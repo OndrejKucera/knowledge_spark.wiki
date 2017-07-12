@@ -1,9 +1,9 @@
 .... spark notes ... The main source for these notes is [Spark: The Definitive Guide](http://shop.oreilly.com/product/0636920034957.do)
 
 ## Introduction
-* ---date of creation
+* The first stable version of [Apache Spark](https://spark.apache.org/) was released in May 2014
 * Spark is primarily written in Scala
-* The Scala, Java, Python, R and SQL can be used to use Spark
+* The Scala, Java, Python, R (and SQL) can be used to use Spark
 * Spark is a framework for managing and coordinating the resources of a cluster for the goal to process a huge amount of data. 
 * Spark has two API - The Unstructured and Structured
 * The Unstructured API is lower level API, includes RDD, Accumulators and Broadcast variables. It is for work with raw Java objects
