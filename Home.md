@@ -1,0 +1,20 @@
+.... spark notes ... The main source for these notes is [Spark: The Definitive Guide](http://shop.oreilly.com/product/0636920034957.do)
+
+## Introduction
+* ---date of creation
+* Spark is primarily written in Scala
+* The Scala, Java, Python, R and SQL can be used to use Spark
+* Spark is a framework for managing and coordinating the resources of a cluster for the goal to process a huge amount of data. 
+* Spark has two API - The Unstructured and Structured
+* The Unstructured API is lower level API, includes RDD, Accumulators and Broadcast variables. It is for work with raw Java objects
+* The Structured API includes DataFrames, Datasets, Spark SQL. Is the interface that most users should use. It has some optimization work with structured data
+* There are Spark Core, MLlib,  GraphX and SparkR
+* Spark console `./bin/spark-shell`
+
+### Basic architecture
+* Cluster - group of machines
+* Spark architecture consists of **driver** process and **executors** processes
+* **Driver** process runs on Driver node and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is essential part of Spark
+* **Executor** is responsible for executing code and reporting the state back to driver
+* **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone).
+* Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
