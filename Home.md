@@ -18,3 +18,6 @@
 * **Executor** is responsible for executing code and reporting the state back to driver
 * **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone).
 * Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
+
+* SparkSession - It is the entrance point to execute code in Spark
+*
