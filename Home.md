@@ -8,6 +8,7 @@
 * Spark has two API - The Unstructured and Structured
 * The **Unstructured** API is lower level API, includes RDD, Accumulators and Broadcast variables. It is for work with raw Java objects
 * The **Structured** API includes DataFrames, Datasets, Spark SQL. Is the interface that most users should use. It has some optimization work with structured data
+* Spark organizes computation into two categories - **transformations** and **actions**.
 * There are Spark Core, MLlib,  GraphX and SparkR
 * Spark console `./bin/spark-shell`
 
@@ -19,5 +20,9 @@
 * **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone).
 * Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
 
-* SparkSession - It is the entrance point to execute code in Spark
+* **SparkSession** - It is the entrance point to execute code in Spark
+* **DataFrame** - It is a table of data with rows and columns. It has **schema** that represents name of column. DataFrame has zero or more partitions. When the DataFrame is crated we perform transformation.
+* **Partition** -  It is a collection of rows that sit on one physical machine in our cluster.
+
+### Transformations
 *
