@@ -21,9 +21,24 @@
 * **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone)
 * Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
 
-* **SparkSession** - It is the entrance point to execute code in Spark
+* **SparkSession** - It is the entrance point to execute code in Spark.
 * **DataFrame** - It is a table of data with rows and columns. It has **schema** that represents the name of a column. DataFrame has zero or more partitions. When the DataFrame is created the transformation is performed.
 * **Partition** -  It is a collection of rows that sit on one physical machine in our cluster.
 
 ### Transformations
-*
+* Operations that create a new DataFrame but do not execute any computation
+* DataFrame **transformations do not trigger Spark** to execute your code, they are lazily evaluated
+* Lazy evaluation - Spark waits until the very last moment to execute your transformations
+* In Spark, there is build transformation **plan** first and then the transformations are applied.
+
+### Actions
+* Actions trigger computation
+* i.e. compute a result of series of the transformation. The simplest one is _count_
+* Three type of actions:
+  * for viewing data in console
+  * for collect data to native objects
+  * for writing data to output source
+
+### Spark UI
+* Spark UI is available on port 4040 of the driver node
+* The Spark UI shows states of Spark jobs, environment, and cluster
