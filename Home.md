@@ -18,9 +18,9 @@
 * Cluster - group of machines
 * Spark application - consists of **driver** process and **executors** processes.
 * **Driver** process - runs on Driver node and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is an essential part of Spark (the heart of a spark app).
-* **Executor** is responsible for executing code and reporting the state back to driver
-* **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone)
-* Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
+* **Executor** - is responsible for executing code and reporting the state back to the driver.
+* **Cluster Manager** - controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone). Thanks to that, there can be multiple Spark applications running at same time.
+* Spark has also **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
 
 * **SparkSession** - It is the entrance point to execute code in Spark.
 * **DataFrame** - It is a table of data with rows and columns. It has **schema** that represents the name of a column. DataFrame has zero or more partitions. When the DataFrame is created the transformation is performed.
