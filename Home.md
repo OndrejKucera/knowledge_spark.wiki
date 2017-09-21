@@ -16,8 +16,8 @@
 
 ### Basic architecture
 * Cluster - group of machines
-* Spark architecture consists of **driver** process and **executors** processes
-* **Driver** process runs on Driver node and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is essential part of Spark
+* Spark application - consists of **driver** process and **executors** processes.
+* **Driver** process - runs on Driver node and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is an essential part of Spark (the heart of a spark app).
 * **Executor** is responsible for executing code and reporting the state back to driver
 * **Cluster Manager** controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone)
 * Spark has also **local mode**. Processes run on local machine instead of cluster -> it is the easiest way to run Spark
