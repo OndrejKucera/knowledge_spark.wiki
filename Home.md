@@ -6,7 +6,7 @@
 * The Scala, Java, Python, R (and SQL) can be used to use Spark
 * Spark is a framework for managing and coordinating the resources of a cluster for the goal to process a huge amount of data. 
 * Spark has two API - The Unstructured and Structured
-* The **Unstructured** API is lower level API, includes **RDD**, **Accumulators** and **Broadcast variables**. It works mainly with raw Java objects.
+* The **Unstructured** API is lower level API, includes **RDD**, **Accumulators** and **Broadcast variables**. It is mainly for manipulation of raw Java objects.
 * The **Structured** API includes **DataFrames**, **Datasets**, **Spark SQL**. Is the interface that most users should use. It does some optimization work with structured data.
 * Spark organizes computation into two categories - **transformations** and **actions**.
 * Core Spark data structures are **immutable**
