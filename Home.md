@@ -23,11 +23,13 @@
 * Spark has also **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
 
 * **SparkSession** - It is the entrance point to execute code in Spark.
-* **DataFrame** - It is a table of data with rows and columns. It has **schema** that represents the names of columns. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
+* **DataFrame** - It is a table of data with rows and columns. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
+  * DataFrame has **schema** that represents the names of columns and the type of data. 
 * **Partition** -  It is a collection of rows that sit on one physical machine in the cluster. Spark will operate on each partition in parallel unless an operation calls for a shuffle, where multiple partitions need to share data.
+  * The **partitioning scheme** defines how that is broken up, this can be set to be based on values in a certain column or non-deterministically.
 
 ### Transformations
-* Core structures are immutable (can not be changed). If you want to create a new data structure (DataFrame), you have to create set of instructions. They are called transformations.
+* Core structures are immutable (cannot be changed). If you want to create a new data structure (DataFrame), you have to create set of instructions. They are called transformations.
 * DataFrame **transformations do not trigger Spark** to execute your code, they are lazily evaluated.
 * Lazy evaluation - Spark waits until the very last moment to execute your transformations.
 * In Spark, there is build transformation **plan** first and then the transformations are applied.
