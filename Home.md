@@ -21,10 +21,8 @@
 * **Executor** - is responsible for executing code and reporting the state back to the driver.
 * **Cluster Manager** - controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone). Thanks to that, there can be multiple Spark applications running at same time.
 * Spark has also **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
-
 * **SparkSession** - It is the entrance point to execute code in Spark.
-* **DataFrame** - It is a table of data with rows and columns. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
-  * DataFrame has **schema** that represents the names of columns and the type of data. 
+* **[DataFrame](https://github.com/OndrejKucera/spark_knowledge/wiki/DataFrames)** - It is a table of data with rows and columns that are defined by a schema. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
 * **Partition** -  It is a collection of rows that sit on one physical machine in the cluster. Spark will operate on each partition in parallel unless an operation calls for a shuffle, where multiple partitions need to share data.
   * The **partitioning scheme** defines how that is broken up, this can be set to be based on values in a certain column or non-deterministically.
 
