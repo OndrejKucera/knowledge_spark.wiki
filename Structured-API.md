@@ -15,5 +15,4 @@ Distinct APIs within the In the Structured APIs
 - DataFrames - untyped API, goes across languages
 - Dataset
 
-explain(): Unit
-Prints the physical plan to the console for debugging purposes.
+Note: Method Dataset.explain() - Prints the physical plan to the console for debugging purposes.
