@@ -52,3 +52,6 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 
 ### DataFrames and SQL
 * There is no performance difference between writing SQL queries or writing DataFrame code.
+
+
+Note: Method Dataset.explain() - Prints the physical plan to the console for debugging purposes.
