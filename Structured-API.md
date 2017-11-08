@@ -18,7 +18,17 @@ Distinct APIs within the In the Structured APIs
 - **Columns** - they can represent a simple type like an integer or string, complex types like an array or map, or a null value
 - **Rows** - Row objects are the most general way of getting data into, and out of, Spark and are available in all languages. Each record in a DataFrame must be of Row type.
 - **Spark Value Types** - 
+- **Encoders** - Using Spark from Scala and Java allows you to define your own JVM types to use in place of Rows that consist of the above data types.
 
+Spark Execution:
+- Write DataFrame/Dataset/SQL Code
+- If valid code, Spark converts this to a 'Logical Plan'
+- Spark transforms this 'Logical Plan' into a 'Physical Plan'
+- Spark then executes this 'Physical Plan' on the cluster
 
+Logical Planning:
+- user code into an unresolved logical plan
+-
 
-Note: Method Dataset.explain() - Prints the physical plan to the console for debugging purposes.
+Physical Planning:
+-
