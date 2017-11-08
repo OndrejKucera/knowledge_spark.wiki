@@ -1,4 +1,4 @@
-Strutured API refer to operations on DataFrames, Datasets, and in Spark SQL. Most operation apply both batch and stream computation.
+Structured API refer to operations on DataFrames, Datasets, and in Spark SQL. Most operations apply both batch and stream computation.
 
 Spark has two notions of “structured” data structures: DataFrames and Datasets
 
