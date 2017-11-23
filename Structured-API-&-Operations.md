@@ -17,14 +17,23 @@ When we perform an action on a DataFrame we instruct Spark to perform the actual
 - **DataFrames** 
   * Untyped API, goes across languages. The 'untyped API' does have types but it only operates on Spark types at runtime.
 - **Datasets**
-  - typed API, only available to JVM based languages (Scala and Java). The “typed API” allows you to define your own types to represent each record in your dataset with “case classes or Java Beans” and types are checked at compile time.
-* **Columns**
+  * typed API, only available to JVM based languages (Scala and Java). The “typed API” allows you to define your own types to represent each record in your dataset with “case classes or Java Beans” and types are checked at compile time.
+- **Columns**
   * They can represent a simple type like an integer or string, complex types like an array or map, or a null value.
   * We can select, manipulate, and remove columns from DataFrames.
   * We can construct and or refer to columns with the functions _col_ or _column_ in package _import org.apache.spark.sql.functions._
+  * To refer to a specific DataFrame’s column, we can use the _col_ method on the specific _DataFrame_. (i.e. df.col("count"))
   * Columns are not resolved until we compare the column names with those we are maintaining in the catalog.
+  * When you want to get DataFrame’s columns then use _columns_ method, df.columns()
+- **Expressions**
+  * Expressions are columns. _expr("someCol")_ is is equivalent to _col("someCol")_
+  * Columns provide a subset of expressions functionality. 
+  * It is set of transformations on records in DataFrames.
 - **Rows** 
   * Row objects are the most general way of getting data into, and out of, Spark and are available in all languages. Each record in a DataFrame must be of Row type.
+  * Row has no schema
+  * Row objects are the objects that column expressions operate on to produce some usable value.
+  * We can get Row by call method first, _df.first()_
 - **Spark Value Types**
   * Basic types are mapped into the spark types.
 - **Encoders**
