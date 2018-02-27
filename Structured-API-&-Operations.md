@@ -1,10 +1,8 @@
 Structured API refer to operations on DataFrames, Datasets, and in Spark SQL. Most operations apply both batch and stream computation.
 
-Spark has two notions of “structured” data structures: DataFrames and Datasets
-
 Two distinct in the Structured APIs: **DataFrames and Datasets** are distributed tables with rows and columns. Columns have type information.
 
-The plan specifies how to perform a series of transformations over DataFrame to generate the correct output.
+**The plan** specifies how to perform a series of transformations over DataFrame to generate the correct output.
 When we perform an action on a DataFrame we instruct Spark to perform the actual transformations that represent that DataFrame.
 
 ### Schema:
@@ -41,7 +39,7 @@ When we perform an action on a DataFrame we instruct Spark to perform the actual
 
 ### Spark Execution:
 - Write DataFrame/Dataset/SQL Code
-- If valid code, Spark converts this to a 'Logical Plan' (set of abstract transformations that do not refer to executors or drivers.)
+- If the code is valid, Spark converts it to a 'Logical Plan' (set of abstract transformations that do not refer to executors or drivers.)
 - Spark transforms this 'Logical Plan' into a 'Physical Plan'
 - Spark then executes this 'Physical Plan' on the cluster
 
