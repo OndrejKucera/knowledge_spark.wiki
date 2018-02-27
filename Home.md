@@ -5,13 +5,11 @@
 It is more than computing model but an ecosystem of a variety of packages, libraries, and systems built on top of the Core of Spark.
 
 ## Introduction
+* Spark is primarily written in Scala and can be used also with Java, Python, R (and SQL).
 * The first stable version of [Apache Spark](https://spark.apache.org/) was released in May 2014
-* Spark is a framework for just managing and coordinating the resources of a cluster of computers.
-* Spark is primarily written in Scala
-* The Scala, Java, Python, R (and SQL) can be used to use Spark
 * Spark is a framework for managing and coordinating the resources of a cluster for the goal to process a huge amount of data.
-* Spark has several core abstractions: Datasets, DataFrames, SQL Tables, and Resilient Distributed Datasets (RDDs). These abstractions all represent distributed collections of data however they have different interfaces for working with that data.
 * Spark has two API - The Unstructured and Structured
+* Spark has several core abstractions: [Datasets](), [DataFrames](), [SQL Tables](), and [Resilient Distributed Datasets]() (RDDs). These abstractions all represent distributed collections of data however they have different interfaces for working with that data.
 * The **Unstructured** API is lower level API, includes **RDD**, **Accumulators** and **Broadcast variables**. It is mainly for manipulation of raw Java objects.
 * The **Structured** API includes **DataFrames**, **Datasets**, **Spark SQL**. Is the interface that most users should use. It does some optimization work with structured data. It organizes data into the table.
 * Spark organizes computation into two categories - **transformations** and **actions**.
@@ -25,7 +23,7 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 * **Driver process** - runs on **Driver node** and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is an essential part of Spark (the heart of a spark app).
 * **Executor** - is responsible for executing code and reporting the state back to the driver.
 * **Cluster Manager** - controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone). Thanks to that, there can be multiple Spark applications running at same time.
-* Spark has also **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
+* Spark can also run in **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
 * **SparkSession** - It is the entrance point to execute code in Spark.
 * **[DataFrame](https://github.com/OndrejKucera/spark_knowledge/wiki/DataFrames)** - It is a table of data with rows and columns that are defined by a schema. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
 * **Partition** -  It is a collection of rows that sit on one physical machine in the cluster. Spark will operate on each partition in parallel unless an operation calls for a shuffle, where multiple partitions need to share data.
