@@ -1,6 +1,6 @@
 .... spark notes ... The main source for these notes is [Spark: The Definitive Guide](http://shop.oreilly.com/product/0636920034957.do)
 
-**Spark** is a distributed programming model where the user specifies [transformations](https://github.com/OndrejKucera/spark_knowledge/wiki/Transformations), which build up a directed-acyclic-graph of instructions, and actions, which begin the process of executing that graph of instructions, as a single job, by breaking it down into stages and tasks to execute across the cluster.
+**Spark** is a distributed programming model where the user specifies [transformations](https://github.com/OndrejKucera/spark_knowledge/wiki/Transformations), which build up a [directed-acyclic-graph]() of instructions, and [actions](), which begin the process of executing that graph of instructions, as a single job, by breaking it down into stages and tasks to execute across the cluster. (note: quite complicated right :D )
 
 It is more than computing model but an ecosystem of a variety of packages, libraries, and systems built on top of the Core of Spark.
 
