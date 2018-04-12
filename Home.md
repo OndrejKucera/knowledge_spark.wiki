@@ -22,7 +22,7 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 * Spark application - consists of **driver process** and **executors processes**.
 * **Driver process** - runs on **Driver node** and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is an essential part of Spark (the heart of a spark app).
 * **Executor** - is responsible for executing code and reporting the state back to the driver.
-* **Cluster Manager** - controls physical machines and allocate resources to Spark application (i.e. Mesos, YARN, standalone). Thanks to that, there can be multiple Spark applications running at same time.
+* **Cluster Manager** - controls physical machines and allocate resources to Spark application. Spark supports three cluster managers: Standalone Cluster Manager, Apache Mesos, and Hadoop YARN. Thanks to that, there can be multiple Spark applications running at same time.
 * Spark can also run in **local mode**. Processes run on local machine instead of a cluster -> it is the easiest way to run Spark.
 * **SparkSession** - It is the entrance point to execute code in Spark.
 * **[DataFrame](https://github.com/OndrejKucera/spark_knowledge/wiki/DataFrames)** - It is a table of data with rows and columns that are defined by a schema. DataFrame has zero or more partitions (data can be on more computers). When the DataFrame is created the transformation is performed.
