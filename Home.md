@@ -14,11 +14,18 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 * The **Structured** API includes **DataFrames**, **Datasets**, **Spark SQL**. Is the interface that most users should use. It does some optimization work with structured data. It organizes data into the table.
 * Spark organizes computation into two categories - **transformations** and **actions**.
 * Core Spark data structures are **immutable**.
-* Outside of Spark Core, there are many other components SparkSQL, MLlib, Spark Streaming, GraphX.
 * Spark console - `./bin/spark-shell`
 
+### Spark components
+Outside of Spark Core, there are other components: SparkSQL, MLlib, Spark Streaming, GraphX.
+* **SparkSQL**:
+* **MLlib**:
+* **Spark Streaming**:
+* **GraphX**:
+
+
 ### Basic architecture
-* Cluster - group of machines
+* Cluster - a group of machines
 * Spark application - consists of **driver process** and **executors processes**.
 * **Driver process** - runs on **Driver node** and maintains information about Spark app, responses user's program, analyzing, distributing and scheduling work for executors. It is an essential part of Spark (the heart of a spark app).
 * **Executor** - is responsible for executing code and reporting the state back to the driver.
@@ -39,8 +46,8 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 * Actions trigger computation.
 * i.e. compute a result of series of the transformation. The simplest one is _count_
 * Three types of actions:
-  * for viewing data in console
-  * for collect data to native objects
+  * for viewing data in the console
+  * to collect data to native objects
   * for writing data to output source
 
 ### Spark UI
