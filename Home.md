@@ -14,7 +14,7 @@ It is more than computing model but an ecosystem of a variety of packages, libra
 * The **Structured** API includes **DataFrames**, **Datasets**, **Spark SQL**. Is the interface that most users should use. It does some optimization work with structured data. It organizes data into the table.
 * Spark organizes computation into two categories - **transformations** and **actions**.
 * Core Spark data structures are **immutable**.
-* Outside of Spark Core, there are many other libraries MLlib,  GraphX and SparkR.
+* Outside of Spark Core, there are many other components SparkSQL, MLlib, Spark Streaming, GraphX.
 * Spark console - `./bin/spark-shell`
 
 ### Basic architecture
