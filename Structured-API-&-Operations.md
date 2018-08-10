@@ -36,3 +36,7 @@ When we perform an action on a DataFrame we instruct Spark to perform the actual
   * Basic types are mapped into the spark types.
 - **Encoders**
   * Using Spark from Scala and Java allows you to define your own JVM types to use in place of Rows that consist of the above data types.
+
+====
+* There is no performance difference between writing SQL queries or writing DataFrame code.
+Note: Method Dataset.explain() - Prints the physical plan to the console for debugging purposes.
